@@ -15628,5 +15628,65 @@
   "has_call": true,
   "call_owner_side": true,
   "issue_rcept_dt": "20261127"
+ },
+ "01588189_1": {
+  "corp_name": "씨메스로보틱스",
+  "corp_code": "01588189",
+  "bd_tm": 1,
+  "cv_prc": 25000.0,
+  "floor_prc": 21250.0,
+  "has_call": true,
+  "call_owner_side": false,
+  "issue_rcept_dt": "20261201"
+ },
+ "01810477_1": {
+  "corp_name": "노타",
+  "corp_code": "01810477",
+  "bd_tm": 1,
+  "cv_prc": 13654.0,
+  "floor_prc": 10924.0,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261201"
+ },
+ "00989664_5": {
+  "corp_name": "코아스템켐온",
+  "corp_code": "00989664",
+  "bd_tm": 5,
+  "cv_prc": 1368.0,
+  "floor_prc": null,
+  "has_call": false,
+  "call_owner_side": false,
+  "issue_rcept_dt": "20261201"
+ },
+ "00367695_37": {
+  "corp_name": "에이전트AI",
+  "corp_code": "00367695",
+  "bd_tm": 37,
+  "cv_prc": 1293.0,
+  "floor_prc": 906.0,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261201"
+ },
+ "00442905_6": {
+  "corp_name": "디에스엠",
+  "corp_code": "00442905",
+  "bd_tm": 6,
+  "cv_prc": 3010.0,
+  "floor_prc": 2107.0,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261130"
+ },
+ "00103130_39": {
+  "corp_name": "MDS스피어",
+  "corp_code": "00103130",
+  "bd_tm": 39,
+  "cv_prc": 1737.0,
+  "floor_prc": 1216.0,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261130"
  }
 }
