@@ -15688,5 +15688,35 @@
   "has_call": true,
   "call_owner_side": true,
   "issue_rcept_dt": "20261130"
+ },
+ "01042650_6": {
+  "corp_name": "큐리언트",
+  "corp_code": "01042650",
+  "bd_tm": 6,
+  "cv_prc": 19061.0,
+  "floor_prc": null,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261203"
+ },
+ "01042650_5": {
+  "corp_name": "큐리언트",
+  "corp_code": "01042650",
+  "bd_tm": 5,
+  "cv_prc": 19061.0,
+  "floor_prc": 13343.0,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261203"
+ },
+ "00605124_13": {
+  "corp_name": "알파칩스",
+  "corp_code": "00605124",
+  "bd_tm": 13,
+  "cv_prc": 4765.0,
+  "floor_prc": null,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261203"
  }
 }
