@@ -15718,5 +15718,15 @@
   "has_call": true,
   "call_owner_side": true,
   "issue_rcept_dt": "20261203"
+ },
+ "01327092_5": {
+  "corp_name": "라닉스",
+  "corp_code": "01327092",
+  "bd_tm": 5,
+  "cv_prc": 1439.0,
+  "floor_prc": 1008.0,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261204"
  }
 }
