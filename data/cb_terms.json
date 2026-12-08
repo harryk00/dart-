@@ -15728,5 +15728,45 @@
   "has_call": true,
   "call_owner_side": true,
   "issue_rcept_dt": "20261204"
+ },
+ "01573381_5": {
+  "corp_name": "레이저쎌",
+  "corp_code": "01573381",
+  "bd_tm": 5,
+  "cv_prc": 4540.0,
+  "floor_prc": null,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261207"
+ },
+ "01764099_3": {
+  "corp_name": "링크솔루션",
+  "corp_code": "01764099",
+  "bd_tm": 3,
+  "cv_prc": 16770.0,
+  "floor_prc": 11739.0,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261207"
+ },
+ "01246034_11": {
+  "corp_name": "다이나믹솔루션",
+  "corp_code": "01246034",
+  "bd_tm": 11,
+  "cv_prc": 1094.0,
+  "floor_prc": null,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261207"
+ },
+ "00526872_9": {
+  "corp_name": "이수앱지스",
+  "corp_code": "00526872",
+  "bd_tm": 9,
+  "cv_prc": 3225.0,
+  "floor_prc": null,
+  "has_call": true,
+  "call_owner_side": false,
+  "issue_rcept_dt": "20261207"
  }
 }
