@@ -15778,5 +15778,25 @@
   "has_call": false,
   "call_owner_side": false,
   "issue_rcept_dt": "20261208"
+ },
+ "00303873_48": {
+  "corp_name": "CJ CGV",
+  "corp_code": "00303873",
+  "bd_tm": 48,
+  "cv_prc": 5460.0,
+  "floor_prc": null,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261210"
+ },
+ "00561732_1": {
+  "corp_name": "아스플로",
+  "corp_code": "00561732",
+  "bd_tm": 1,
+  "cv_prc": 30784.0,
+  "floor_prc": 26167.0,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261210"
  }
 }
