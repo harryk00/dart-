@@ -15818,5 +15818,15 @@
   "has_call": false,
   "call_owner_side": false,
   "issue_rcept_dt": "20261211"
+ },
+ "00206686_14": {
+  "corp_name": "케이피엠테크",
+  "corp_code": "00206686",
+  "bd_tm": 14,
+  "cv_prc": 3871.0,
+  "floor_prc": 2710.0,
+  "has_call": true,
+  "call_owner_side": false,
+  "issue_rcept_dt": "20261214"
  }
 }
