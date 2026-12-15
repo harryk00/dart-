@@ -15828,5 +15828,45 @@
   "has_call": true,
   "call_owner_side": false,
   "issue_rcept_dt": "20261214"
+ },
+ "01231786_8": {
+  "corp_name": "엑스페릭스",
+  "corp_code": "01231786",
+  "bd_tm": 8,
+  "cv_prc": 1939.0,
+  "floor_prc": null,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261215"
+ },
+ "01203808_3": {
+  "corp_name": "AP시스템",
+  "corp_code": "01203808",
+  "bd_tm": 3,
+  "cv_prc": 16666.0,
+  "floor_prc": 15151.0,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261215"
+ },
+ "00327396_20": {
+  "corp_name": "옵트론텍",
+  "corp_code": "00327396",
+  "bd_tm": 20,
+  "cv_prc": 1819.0,
+  "floor_prc": 1547.0,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261215"
+ },
+ "00543204_23": {
+  "corp_name": "아이오케이이엔엠",
+  "corp_code": "00543204",
+  "bd_tm": 23,
+  "cv_prc": 3820.0,
+  "floor_prc": 2674.0,
+  "has_call": false,
+  "call_owner_side": false,
+  "issue_rcept_dt": "20261215"
  }
 }
