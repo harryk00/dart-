@@ -15868,5 +15868,45 @@
   "has_call": false,
   "call_owner_side": false,
   "issue_rcept_dt": "20261215"
+ },
+ "00369569_9": {
+  "corp_name": "비케이홀딩스",
+  "corp_code": "00369569",
+  "bd_tm": 9,
+  "cv_prc": 2687.0,
+  "floor_prc": 2500.0,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261218"
+ },
+ "00417167_5": {
+  "corp_name": "풍원정밀",
+  "corp_code": "00417167",
+  "bd_tm": 5,
+  "cv_prc": 3202.0,
+  "floor_prc": null,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261218"
+ },
+ "00141149_3": {
+  "corp_name": "영진약품",
+  "corp_code": "00141149",
+  "bd_tm": 3,
+  "cv_prc": 639.0,
+  "floor_prc": null,
+  "has_call": false,
+  "call_owner_side": false,
+  "issue_rcept_dt": "20261218"
+ },
+ "01222867_12": {
+  "corp_name": "제테마",
+  "corp_code": "01222867",
+  "bd_tm": 12,
+  "cv_prc": 4762.0,
+  "floor_prc": null,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261218"
  }
 }
