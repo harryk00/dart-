@@ -15908,5 +15908,45 @@
   "has_call": true,
   "call_owner_side": true,
   "issue_rcept_dt": "20261218"
+ },
+ "01015160_15": {
+  "corp_name": "PS일렉트로닉스",
+  "corp_code": "01015160",
+  "bd_tm": 15,
+  "cv_prc": 8122.0,
+  "floor_prc": null,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261221"
+ },
+ "01015160_11": {
+  "corp_name": "PS일렉트로닉스",
+  "corp_code": "01015160",
+  "bd_tm": 11,
+  "cv_prc": 8122.0,
+  "floor_prc": null,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261221"
+ },
+ "01596920_1": {
+  "corp_name": "알지노믹스",
+  "corp_code": "01596920",
+  "bd_tm": 1,
+  "cv_prc": 37400.0,
+  "floor_prc": 26200.0,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261221"
+ },
+ "00997812_6": {
+  "corp_name": "코미코",
+  "corp_code": "00997812",
+  "bd_tm": 6,
+  "cv_prc": 17370.0,
+  "floor_prc": null,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261221"
  }
 }
