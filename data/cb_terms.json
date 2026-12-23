@@ -15393,11 +15393,11 @@
   "corp_name": "쏘닉스",
   "corp_code": "00561723",
   "bd_tm": 1,
-  "cv_prc": 4813.0,
+  "cv_prc": 4637.0,
   "floor_prc": null,
   "has_call": true,
   "call_owner_side": true,
-  "issue_rcept_dt": "20261029"
+  "issue_rcept_dt": "20261222"
  },
  "01406265_1": {
   "corp_name": "와이랩",
@@ -15948,5 +15948,45 @@
   "has_call": true,
   "call_owner_side": true,
   "issue_rcept_dt": "20261221"
+ },
+ "01381984_8": {
+  "corp_name": "SKAI",
+  "corp_code": "01381984",
+  "bd_tm": 8,
+  "cv_prc": 1213.0,
+  "floor_prc": null,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261223"
+ },
+ "00125974_73": {
+  "corp_name": "삼부토건",
+  "corp_code": "00125974",
+  "bd_tm": 73,
+  "cv_prc": 1000.0,
+  "floor_prc": 1000.0,
+  "has_call": true,
+  "call_owner_side": false,
+  "issue_rcept_dt": "20261222"
+ },
+ "00125974_72": {
+  "corp_name": "삼부토건",
+  "corp_code": "00125974",
+  "bd_tm": 72,
+  "cv_prc": 1000.0,
+  "floor_prc": 1000.0,
+  "has_call": true,
+  "call_owner_side": false,
+  "issue_rcept_dt": "20261222"
+ },
+ "00252269_10": {
+  "corp_name": "아이에이",
+  "corp_code": "00252269",
+  "bd_tm": 10,
+  "cv_prc": 2819.0,
+  "floor_prc": 1974.0,
+  "has_call": true,
+  "call_owner_side": false,
+  "issue_rcept_dt": "20261222"
  }
 }
