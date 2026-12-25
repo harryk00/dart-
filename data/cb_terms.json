@@ -16018,5 +16018,15 @@
   "has_call": true,
   "call_owner_side": false,
   "issue_rcept_dt": "20261223"
+ },
+ "00128546_5": {
+  "corp_name": "삼천당제약",
+  "corp_code": "00128546",
+  "bd_tm": 5,
+  "cv_prc": 191265.0,
+  "floor_prc": null,
+  "has_call": true,
+  "call_owner_side": true,
+  "issue_rcept_dt": "20261224"
  }
 }
