@@ -16038,5 +16038,15 @@
   "has_call": false,
   "call_owner_side": false,
   "issue_rcept_dt": "20261228"
+ },
+ "00169048_39": {
+  "corp_name": "HLB글로벌",
+  "corp_code": "00169048",
+  "bd_tm": 39,
+  "cv_prc": 1157.0,
+  "floor_prc": null,
+  "has_call": true,
+  "call_owner_side": false,
+  "issue_rcept_dt": "20261229"
  }
 }
